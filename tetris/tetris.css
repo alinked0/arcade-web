@@ -1,0 +1,48 @@
+body {
+    text-align: center;
+    background-color: #DDEEEE;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #DDEEEE;
+    background-color: #005588;
+    border: 3px solid #002255;
+}
+
+#champ {
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+
+#champ table {
+    height: 100%;
+    border-collapse: collapse;
+}
+
+#champ table, td, th {
+    border: 1px solid #002255;
+    border-collapse: collapse;
+    background-color: #BBDDDD;
+}
+
+#champ table td {
+    width: 1em;
+    height: 1em;
+}
+
+
+
+#champ .vide{
+    background-color: #BBDDDD;
+}
+
+#champ .occ{
+    background-color: #114444;
+}
+
+#score-container {
+    font-weight: bold;
+}
+
